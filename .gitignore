@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local tooling
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local project data, uploaded documents, and generated outputs
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+tmp/
+temp/
+*.log
+*.bak
+*.backup
+
+# OS files
+Thumbs.db
+.DS_Store
